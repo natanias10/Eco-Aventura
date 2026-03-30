@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoAventura - Mais Ciência na Escola</title>
+    <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/favicon/site.webmanifest" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600;700&display=swap');
+      
+      body {
+        font-family: 'Fredoka', sans-serif;
+        background-color: #1a1a1a;
+        /* Allow scrolling on landing page, overflow hidden will be handled by app container if needed */
+      }
+      
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #10b981;
+        border-radius: 5px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #059669;
+      }
+
+      .text-shadow-sm {
+        text-shadow: 1px 1px 0px rgba(0,0,0,0.3);
+      }
+      .text-shadow-lg {
+        text-shadow: 2px 2px 0px rgba(0,0,0,0.2), 4px 4px 0px rgba(0,0,0,0.1);
+      }
+      
+      /* 3D Button Press Effect */
+      .btn-3d {
+        transition: all 0.1s;
+        transform: translateY(0);
+        box-shadow: 0 6px 0 var(--btn-shadow-color);
+      }
+      .btn-3d:active {
+        transform: translateY(6px);
+        box-shadow: 0 0 0 var(--btn-shadow-color);
+      }
+
+      .animate-float {
+        animation: float 6s ease-in-out infinite;
+      }
+      @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-20px); }
+        100% { transform: translateY(0px); }
+      }
+    </style>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
